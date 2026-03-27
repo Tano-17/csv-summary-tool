@@ -1,0 +1,30 @@
+{
+  "shape": {
+    "rows": 5,
+    "cols": 4
+  },
+  "columns": {
+    "name": {
+      "unique_count": 5,
+      "most_common": "Ada"
+    },
+    "age": {
+      "min": 22.0,
+      "max": 34.0,
+      "mean": 27.8,
+      "median": 28.0,
+      "std": 4.6
+    },
+    "city": {
+      "unique_count": 3,
+      "most_common": "Lagos"
+    },
+    "salary ": {
+      "min": 90000.0,
+      "max": 200000.0,
+      "mean": 147000.0,
+      "median": 150000.0,
+      "std": 43531.6
+    }
+  }
+}
